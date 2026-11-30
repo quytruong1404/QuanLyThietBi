@@ -3,8 +3,7 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Quản lý Thiết bị Nội bộ V2 - Nhóm 5",
-  description: "Dự án tự code - Chuyên đề 2",
+  title: "Quản lý Thiết bị Nội bộ "
 };
 
 export default function RootLayout({
@@ -18,7 +17,7 @@ export default function RootLayout({
         {/* Thanh menu don gian */}
         <nav className="bg-white border-b border-slate-200 px-6 py-4 flex items-center justify-between">
           <div className="font-bold text-lg text-blue-600">
-            Quản lý Thiết bị V2
+            Quản lý Thiết bị
           </div>
           <div className="flex gap-6 text-sm font-medium">
             <Link href="/" className="hover:text-blue-600 transition">
