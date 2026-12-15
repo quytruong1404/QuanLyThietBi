@@ -22,10 +22,12 @@ public class DeviceController{
     public Device createDevice(@RequestBody Device device){
         return deviceRepository.save(device);
     }
+
     @DeleteMapping("/{id}")
     public void deleteDevice(@PathVariable long id){
         deviceRepository.deleteById(id);
     }
+
     @PutMapping("/{id}")
     public Device updateDevice(@PathVariable long id, @RequestBody Device newDevice){
         Device oldDevice = deviceRepository.findById(id).orElseThrow(() -> new RuntimeException("device not found"));
